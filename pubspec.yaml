@@ -1,0 +1,48 @@
+name: elearning_app
+description: Aplikasi E-Learning Kampus
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Utilities
+  google_fonts: ^8.1.0
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.6
+  url_launcher: ^6.3.0
+  file_picker: ^11.0.2
+  
+  # Storage & Local State
+  shared_preferences: ^2.2.2
+  
+  # Firebase
+  firebase_core: ^4.10.0
+  firebase_auth: ^6.5.2
+  cloud_firestore: ^6.5.0
+  
+  # Local Authentication (Untuk Login & Absensi Sidik Jari)
+  local_auth: ^2.3.0
+  
+  # Notifications
+  flutter_local_notifications: ^22.0.0
+  timezone: ^0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo_kaputama.png
+    - assets/Gedung_kaputama.JPEG
+  fonts:
+    - family: Milkshake
+      fonts:
+        - asset: assets/fonts/Milkshake.otf
